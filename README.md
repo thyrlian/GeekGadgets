@@ -172,6 +172,7 @@ My personal gadget inventory.
 | Mount & Stand | [LP708](https://www.lulian.cn/product/1101.html) | UGREEN | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/ugreen_lp708.jpg?raw=true" width="100"> |  |  |
 | Mount & Stand | LP876 | UGREEN | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/ugreen_lp876.png?raw=true" width="100"> |  |  |
 | Mount & Stand | [HoverBar Tower](https://www.twelvesouth.com/products/hoverbar-tower) | Twelve South | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/twelvesouth_hoverbar_tower.png?raw=true" width="100"> | Color: Matte White |  |
+| Smart Home | [SLZB-MR4U](https://smlight.tech/products/slzb-mr4u) | SMLIGHT | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/smlight_slzb-mr4u.png?raw=true" width="100"> |  |  |
 | Smart Home | [Hub M1S Gen 2](https://www.aqara.com/en/product/hub-m1s-gen-2/) | Aqara | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/aqara_hub_m1s_gen_2.png?raw=true" width="100"> |  |  |
 | Smart Home | [Hub M3](https://www.aqara.com/en/product/hub-m3/) | Aqara | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/aqara_hub_m3.png?raw=true" width="100"> |  |  |
 | Smart Home | [Presence Sensor FP2](https://www.aqara.com/eu/product/presence-sensor-fp2/) | Aqara | <img src="https://github.com/thyrlian/GeekGadgets/blob/master/assets/images/aqara_presence_sensor_fp2.png?raw=true" width="100"> |  |  |
